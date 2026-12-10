@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="sk-SK" datatype="plaintext" original="ModulesQuincelinkblocksAdmin">
+    <body>
+
+      <trans-unit id="quince.linkblocks.name">
+        <source>Quince link blocks</source>
+        <target>Quince: bloky odkazov</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.label">
+        <source>Link blocks</source>
+        <target>Bloky odkazov</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.desc">
+        <source>Blocks of links for the footer: categories, content pages and addresses of your own.</source>
+        <target>Bloky odkazov do päty: kategórie, stránky s obsahom a vlastné adresy.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.uninstall">
+        <source>Uninstall the module? The blocks and their links will be removed.</source>
+        <target>Odinštalovať modul? Bloky a ich odkazy budú odstránené.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.linkblocks.blocks">
+        <source>Blocks</source>
+        <target>Bloky</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.add">
+        <source>Add block</source>
+        <target>Pridať blok</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.empty">
+        <source>No blocks yet. The footer will show nothing from this module until you add one.</source>
+        <target>Zatiaľ tu nie je žiadny blok. Kým ho nepridáte, päta z tohto modulu nič nezobrazí.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.saved">
+        <source>Blocks saved.</source>
+        <target>Bloky boli uložené.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.removed">
+        <source>Block removed.</source>
+        <target>Blok bol odstránený.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.linkblocks.heading">
+        <source>Heading</source>
+        <target>Nadpis</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.hook">
+        <source>Hook</source>
+        <target>Hook</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.hook.hint">
+        <source>The same name you assign to a footer column in the engine settings.</source>
+        <target>Rovnaký názov, aký priraďujete stĺpcu päty v nastaveniach enginu.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.block">
+        <source>Block</source>
+        <target>Blok</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.shown">
+        <source>Shown in the shop</source>
+        <target>Zobrazený v obchode</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.heading.visible">
+        <source>Heading visible</source>
+        <target>Nadpis viditeľný</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.links">
+        <source>Links</source>
+        <target>Odkazy</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.link">
+        <source>link</source>
+        <target>odkaz</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.links.count">
+        <source>links</source>
+        <target>odkazov</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.link.add">
+        <source>Add link</source>
+        <target>Pridať odkaz</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.points">
+        <source>Points at</source>
+        <target>Vedie na</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.category">
+        <source>Category</source>
+        <target>Kategória</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.cms">
+        <source>Content page</source>
+        <target>Stránka s obsahom</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.custom">
+        <source>Address of your own</source>
+        <target>Vlastná adresa</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.choose">
+        <source>choose</source>
+        <target>vyberte</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.caption">
+        <source>Caption</source>
+        <target>Text odkazu</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.caption.hint">
+        <source>Leave empty to use the name from the catalogue.</source>
+        <target>Ak ponecháte prázdne, použije sa názov z katalógu.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.address">
+        <source>Address</source>
+        <target>Adresa</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.address.hint">
+        <source>Each language can point somewhere else.</source>
+        <target>Každý jazyk môže viesť inam.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.opening">
+        <source>Opening</source>
+        <target>Otváranie</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.newtab">
+        <source>In a new tab</source>
+        <target>Na novej karte</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.block.noname">
+        <source>Block without a heading</source>
+        <target>Blok bez nadpisu</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.link.nolabel">
+        <source>Link without a caption</source>
+        <target>Odkaz bez textu</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.link.fromcatalogue">
+        <source>Name from the catalogue</source>
+        <target>Názov z katalógu</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.save">
+        <source>Save changes</source>
+        <target>Uložiť zmeny</target>
+      </trans-unit>
+
+      <trans-unit id="quince.linkblocks.lang">
+        <source>Language</source>
+        <target>Jazyk</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.lang.empty">
+        <source>empty</source>
+        <target>prázdne</target>
+      </trans-unit>
+
+      <trans-unit id="quince.linkblocks.karta.opis">
+        <source>Lists of links shown in your shop. Most often in the footer.</source>
+        <target>Zoznamy odkazov zobrazované v obchode. Najčastejšie v päte.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.linkblocks.invalid_token">
+        <source>Invalid security token, please try again.</source>
+        <target>Neplatný bezpečnostný token, skúste to znova.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.settings_saved">
+        <source>Settings saved.</source>
+        <target>Nastavenia boli uložené.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.no_blocks">
+        <source>No blocks yet.</source>
+        <target>Zatiaľ tu nie sú žiadne bloky.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.hook.same_as_footer">
+        <source>The same one you set for a footer column.</source>
+        <target>Rovnaký, aký nastavujete pre stĺpec päty.</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

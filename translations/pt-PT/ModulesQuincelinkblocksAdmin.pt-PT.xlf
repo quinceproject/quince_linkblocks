@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="pt-PT" datatype="plaintext" original="ModulesQuincelinkblocksAdmin">
+    <body>
+
+      <trans-unit id="quince.linkblocks.name">
+        <source>Quince link blocks</source>
+        <target>Quince link blocks</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.label">
+        <source>Link blocks</source>
+        <target>Blocos de ligações</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.desc">
+        <source>Blocks of links for the footer: categories, content pages and addresses of your own.</source>
+        <target>Blocos de ligações para o rodapé: categorias, páginas de conteúdo e endereços próprios.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.uninstall">
+        <source>Uninstall the module? The blocks and their links will be removed.</source>
+        <target>Desinstalar o módulo? Os blocos e as respetivas ligações serão removidos.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.linkblocks.blocks">
+        <source>Blocks</source>
+        <target>Blocos</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.add">
+        <source>Add block</source>
+        <target>Adicionar bloco</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.empty">
+        <source>No blocks yet. The footer will show nothing from this module until you add one.</source>
+        <target>Ainda não há blocos. O rodapé não mostrará nada deste módulo até adicionar um.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.saved">
+        <source>Blocks saved.</source>
+        <target>Blocos guardados.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.removed">
+        <source>Block removed.</source>
+        <target>Bloco removido.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.linkblocks.heading">
+        <source>Heading</source>
+        <target>Título</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.hook">
+        <source>Hook</source>
+        <target>Hook</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.hook.hint">
+        <source>The same name you assign to a footer column in the engine settings.</source>
+        <target>O mesmo nome que atribui a uma coluna do rodapé nas definições do engine.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.block">
+        <source>Block</source>
+        <target>Bloco</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.shown">
+        <source>Shown in the shop</source>
+        <target>Visível na loja</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.heading.visible">
+        <source>Heading visible</source>
+        <target>Título visível</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.links">
+        <source>Links</source>
+        <target>Ligações</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.link">
+        <source>link</source>
+        <target>ligação</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.links.count">
+        <source>links</source>
+        <target>ligações</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.link.add">
+        <source>Add link</source>
+        <target>Adicionar ligação</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.points">
+        <source>Points at</source>
+        <target>Aponta para</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.category">
+        <source>Category</source>
+        <target>Categoria</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.cms">
+        <source>Content page</source>
+        <target>Página de conteúdo</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.custom">
+        <source>Address of your own</source>
+        <target>Endereço próprio</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.choose">
+        <source>choose</source>
+        <target>escolher</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.caption">
+        <source>Caption</source>
+        <target>Legenda</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.caption.hint">
+        <source>Leave empty to use the name from the catalogue.</source>
+        <target>Deixe vazio para usar o nome do catálogo.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.address">
+        <source>Address</source>
+        <target>Endereço</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.address.hint">
+        <source>Each language can point somewhere else.</source>
+        <target>Cada idioma pode apontar para outro lugar.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.opening">
+        <source>Opening</source>
+        <target>Abertura</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.newtab">
+        <source>In a new tab</source>
+        <target>Num novo separador</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.block.noname">
+        <source>Block without a heading</source>
+        <target>Bloco sem título</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.link.nolabel">
+        <source>Link without a caption</source>
+        <target>Ligação sem legenda</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.link.fromcatalogue">
+        <source>Name from the catalogue</source>
+        <target>Nome do catálogo</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.save">
+        <source>Save changes</source>
+        <target>Guardar alterações</target>
+      </trans-unit>
+
+      <trans-unit id="quince.linkblocks.lang">
+        <source>Language</source>
+        <target>Idioma</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.lang.empty">
+        <source>empty</source>
+        <target>vazio</target>
+      </trans-unit>
+
+      <trans-unit id="quince.linkblocks.karta.opis">
+        <source>Lists of links shown in your shop. Most often in the footer.</source>
+        <target>Listas de ligações mostradas na sua loja. Na maioria das vezes no rodapé.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.linkblocks.invalid_token">
+        <source>Invalid security token, please try again.</source>
+        <target>Token de segurança inválido. Tente novamente.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.settings_saved">
+        <source>Settings saved.</source>
+        <target>Definições guardadas.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.no_blocks">
+        <source>No blocks yet.</source>
+        <target>Ainda não há blocos.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.hook.same_as_footer">
+        <source>The same one you set for a footer column.</source>
+        <target>O mesmo que definiu para uma coluna do rodapé.</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

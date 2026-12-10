@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="lt-LT" datatype="plaintext" original="ModulesQuincelinkblocksAdmin">
+    <body>
+
+      <trans-unit id="quince.linkblocks.name">
+        <source>Quince link blocks</source>
+        <target>Quince link blocks</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.label">
+        <source>Link blocks</source>
+        <target>Nuorodų blokai</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.desc">
+        <source>Blocks of links for the footer: categories, content pages and addresses of your own.</source>
+        <target>Nuorodų blokai poraštei: kategorijos, turinio puslapiai ir Jūsų pačių adresai.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.uninstall">
+        <source>Uninstall the module? The blocks and their links will be removed.</source>
+        <target>Pašalinti modulį? Blokai ir jų nuorodos bus ištrinti.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.linkblocks.blocks">
+        <source>Blocks</source>
+        <target>Blokai</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.add">
+        <source>Add block</source>
+        <target>Pridėti bloką</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.empty">
+        <source>No blocks yet. The footer will show nothing from this module until you add one.</source>
+        <target>Blokų dar nėra. Kol nepridėsite bloko, poraštėje iš šio modulio nieko nebus rodoma.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.saved">
+        <source>Blocks saved.</source>
+        <target>Blokai išsaugoti.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.removed">
+        <source>Block removed.</source>
+        <target>Blokas pašalintas.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.linkblocks.heading">
+        <source>Heading</source>
+        <target>Antraštė</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.hook">
+        <source>Hook</source>
+        <target>Hook</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.hook.hint">
+        <source>The same name you assign to a footer column in the engine settings.</source>
+        <target>Tas pats pavadinimas, kurį priskiriate poraštės stulpeliui variklio nustatymuose.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.block">
+        <source>Block</source>
+        <target>Blokas</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.shown">
+        <source>Shown in the shop</source>
+        <target>Rodomas parduotuvėje</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.heading.visible">
+        <source>Heading visible</source>
+        <target>Antraštė matoma</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.links">
+        <source>Links</source>
+        <target>Nuorodos</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.link">
+        <source>link</source>
+        <target>nuoroda</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.links.count">
+        <source>links</source>
+        <target>nuorodos</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.link.add">
+        <source>Add link</source>
+        <target>Pridėti nuorodą</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.points">
+        <source>Points at</source>
+        <target>Nukreipia į</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.category">
+        <source>Category</source>
+        <target>Kategorija</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.cms">
+        <source>Content page</source>
+        <target>Turinio puslapis</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.custom">
+        <source>Address of your own</source>
+        <target>Jūsų pačių adresas</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.choose">
+        <source>choose</source>
+        <target>pasirinkite</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.caption">
+        <source>Caption</source>
+        <target>Užrašas</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.caption.hint">
+        <source>Leave empty to use the name from the catalogue.</source>
+        <target>Palikite tuščią, kad būtų naudojamas pavadinimas iš katalogo.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.address">
+        <source>Address</source>
+        <target>Adresas</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.address.hint">
+        <source>Each language can point somewhere else.</source>
+        <target>Kiekviena kalba gali nukreipti kitur.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.opening">
+        <source>Opening</source>
+        <target>Atidarymas</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.newtab">
+        <source>In a new tab</source>
+        <target>Naujoje kortelėje</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.block.noname">
+        <source>Block without a heading</source>
+        <target>Blokas be antraštės</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.link.nolabel">
+        <source>Link without a caption</source>
+        <target>Nuoroda be užrašo</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.link.fromcatalogue">
+        <source>Name from the catalogue</source>
+        <target>Pavadinimas iš katalogo</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.save">
+        <source>Save changes</source>
+        <target>Išsaugoti pakeitimus</target>
+      </trans-unit>
+
+      <trans-unit id="quince.linkblocks.lang">
+        <source>Language</source>
+        <target>Kalba</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.lang.empty">
+        <source>empty</source>
+        <target>tuščia</target>
+      </trans-unit>
+
+      <trans-unit id="quince.linkblocks.karta.opis">
+        <source>Lists of links shown in your shop. Most often in the footer.</source>
+        <target>Jūsų parduotuvėje rodomi nuorodų sąrašai. Dažniausiai poraštėje.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.linkblocks.invalid_token">
+        <source>Invalid security token, please try again.</source>
+        <target>Netinkamas saugos raktas, bandykite dar kartą.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.settings_saved">
+        <source>Settings saved.</source>
+        <target>Nustatymai išsaugoti.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.no_blocks">
+        <source>No blocks yet.</source>
+        <target>Blokų dar nėra.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.hook.same_as_footer">
+        <source>The same one you set for a footer column.</source>
+        <target>Tas pats, kurį nustatėte poraštės stulpeliui.</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="uk-UA" datatype="plaintext" original="ModulesQuincelinkblocksAdmin">
+    <body>
+
+      <trans-unit id="quince.linkblocks.name">
+        <source>Quince link blocks</source>
+        <target>Quince: блоки посилань</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.label">
+        <source>Link blocks</source>
+        <target>Блоки посилань</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.desc">
+        <source>Blocks of links for the footer: categories, content pages and addresses of your own.</source>
+        <target>Блоки посилань для нижнього колонтитула: категорії, сторінки вмісту та власні адреси.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.uninstall">
+        <source>Uninstall the module? The blocks and their links will be removed.</source>
+        <target>Видалити модуль? Блоки та їхні посилання буде видалено.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.linkblocks.blocks">
+        <source>Blocks</source>
+        <target>Блоки</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.add">
+        <source>Add block</source>
+        <target>Додати блок</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.empty">
+        <source>No blocks yet. The footer will show nothing from this module until you add one.</source>
+        <target>Ще немає жодного блоку. Доки ви його не додасте, нижній колонтитул нічого не показуватиме з цього модуля.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.saved">
+        <source>Blocks saved.</source>
+        <target>Блоки збережено.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.removed">
+        <source>Block removed.</source>
+        <target>Блок видалено.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.linkblocks.heading">
+        <source>Heading</source>
+        <target>Заголовок</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.hook">
+        <source>Hook</source>
+        <target>Hook</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.hook.hint">
+        <source>The same name you assign to a footer column in the engine settings.</source>
+        <target>Та сама назва, яку ви призначаєте стовпцю нижнього колонтитула в налаштуваннях рушія.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.block">
+        <source>Block</source>
+        <target>Блок</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.shown">
+        <source>Shown in the shop</source>
+        <target>Показується в магазині</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.heading.visible">
+        <source>Heading visible</source>
+        <target>Заголовок видимий</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.links">
+        <source>Links</source>
+        <target>Посилання</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.link">
+        <source>link</source>
+        <target>посилання</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.links.count">
+        <source>links</source>
+        <target>посилань</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.link.add">
+        <source>Add link</source>
+        <target>Додати посилання</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.points">
+        <source>Points at</source>
+        <target>Веде до</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.category">
+        <source>Category</source>
+        <target>Категорія</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.cms">
+        <source>Content page</source>
+        <target>Сторінка вмісту</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.custom">
+        <source>Address of your own</source>
+        <target>Власна адреса</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.choose">
+        <source>choose</source>
+        <target>виберіть</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.caption">
+        <source>Caption</source>
+        <target>Назва</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.caption.hint">
+        <source>Leave empty to use the name from the catalogue.</source>
+        <target>Залиште порожнім, щоб узяти назву з каталогу.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.address">
+        <source>Address</source>
+        <target>Адреса</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.address.hint">
+        <source>Each language can point somewhere else.</source>
+        <target>Кожна мова може вести в інше місце.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.opening">
+        <source>Opening</source>
+        <target>Відкриття</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.newtab">
+        <source>In a new tab</source>
+        <target>У новій вкладці</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.block.noname">
+        <source>Block without a heading</source>
+        <target>Блок без заголовка</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.link.nolabel">
+        <source>Link without a caption</source>
+        <target>Посилання без назви</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.link.fromcatalogue">
+        <source>Name from the catalogue</source>
+        <target>Назва з каталогу</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.save">
+        <source>Save changes</source>
+        <target>Зберегти зміни</target>
+      </trans-unit>
+
+      <trans-unit id="quince.linkblocks.lang">
+        <source>Language</source>
+        <target>Мова</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.lang.empty">
+        <source>empty</source>
+        <target>порожньо</target>
+      </trans-unit>
+
+      <trans-unit id="quince.linkblocks.karta.opis">
+        <source>Lists of links shown in your shop. Most often in the footer.</source>
+        <target>Списки посилань, що показуються в магазині. Найчастіше в нижньому колонтитулі.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.linkblocks.invalid_token">
+        <source>Invalid security token, please try again.</source>
+        <target>Недійсний токен безпеки, спробуйте ще раз.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.settings_saved">
+        <source>Settings saved.</source>
+        <target>Налаштування збережено.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.no_blocks">
+        <source>No blocks yet.</source>
+        <target>Ще немає блоків.</target>
+      </trans-unit>
+      <trans-unit id="quince.linkblocks.hook.same_as_footer">
+        <source>The same one you set for a footer column.</source>
+        <target>Той самий, який ви встановлюєте для стовпця нижнього колонтитула.</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>
