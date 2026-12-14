@@ -44,7 +44,7 @@ class BlocksController extends QuinceController
             'categories' => $this->blocks->categoryChoices($idLang),
             'pages' => $this->blocks->cmsChoices($idLang),
             'languages' => $this->languages(),
-            'layoutTitle' => 'Link blocks',
+            'layoutTitle' => $this->trans('Link blocks', 'Modules.Quincelinkblocks.Admin'),
             'layoutTitleDomain' => 'Modules.Quincelinkblocks.Admin',
             'quinceRoute' => 'quince_linkblocks',
         ]);

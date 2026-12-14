@@ -293,7 +293,7 @@
 
 <script>
 function quinceLinkBlocks() {
-    const LANGUAGES = {{ languages|map(l => {id: l.id_lang, name: l.name, iso: l.iso_code|upper, default: l.default})|json_encode|raw }};
+    const LANGUAGES = {{ languages|map(l => {id: l.id_lang, name: l.name, iso: l.iso_code|upper, default: l.default, employee: l.employee})|json_encode|raw }};
     const SAVED = {{ blocks|json_encode|raw }};
     const TYPES = {
         category: {{ 'Category'|trans|json_encode|raw }},
@@ -301,9 +301,11 @@ function quinceLinkBlocks() {
         custom: {{ 'Address of your own'|trans|json_encode|raw }}
     };
 
-    // Domyślny język sklepu, nie pierwszy z listy: pole otwarte na obcym języku
-    // zbiera teksty w cudzej rubryce.
+    // Język zalogowanego pracownika, potem język sklepu, nie pierwszy z listy:
+    // pole otwarte na obcym języku zbiera teksty w cudzej rubryce.
+    // DEFAULT_LANG zostaje zapasem dla nazwy na zwiniętym wierszu.
     const DEFAULT_LANG = (LANGUAGES.find(l => l.default) || LANGUAGES[0]).id;
+    const START_LANG = (LANGUAGES.find(l => l.employee) || LANGUAGES.find(l => l.default) || LANGUAGES[0]).id;
 
     let counter = 0;
     const uid = () => 'q-' + (++counter);
@@ -311,7 +313,7 @@ function quinceLinkBlocks() {
     const buildLink = (link) => ({
         uid: uid(),
         open: false,
-        lang: DEFAULT_LANG,
+        lang: START_LANG,
         langOpen: false,
         type: link.type || 'custom',
         id_category: link.id_category || 0,
@@ -324,7 +326,7 @@ function quinceLinkBlocks() {
     const buildBlock = (block) => ({
         uid: uid(),
         open: false,
-        lang: DEFAULT_LANG,
+        lang: START_LANG,
         langOpen: false,
         id: block.id || 0,
         hook: block.hook || 'displayFooter',
